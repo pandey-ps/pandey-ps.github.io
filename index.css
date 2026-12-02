@@ -1,8 +1,13 @@
 @font-face {
     font-family: 'Roobert';
     src: url('/assets/fonts/roobert-vf.woff2') format('woff2');
-    font-weight: 100 900;
+    font-weight: 300 900;
     font-display: swap;
+}
+
+i,
+em {
+    font-variation-settings: 'ital' 11;
 }
 
 html {
